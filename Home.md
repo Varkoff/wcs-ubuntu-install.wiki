@@ -1,1 +1,1 @@
-Welcome to the wcs-ubuntu-install wiki!
+Installation des dépendances et des librairies pour utiliser Ubuntu 18.04.

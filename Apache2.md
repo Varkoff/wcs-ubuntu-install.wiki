@@ -50,7 +50,7 @@ juste en dessous des options de Directory.
 * Vous pouvez également le désactivez avec `sudo ae2dissite DOMAIN`
 * Relancez Apache2 `sudo systemctl reload apache2 && sudo systemctl restart apache2`
 * Vérifiez si le site est actif avec la commande `apache2ctl -S`
-Il devrait retourner 
+* Il devrait afficher ceci : 
 ``` 
 VirtualHost configuration:
 *:80                   is a NameVirtualHost

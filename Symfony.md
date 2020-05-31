@@ -9,7 +9,8 @@ DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
 # Créer une table (Entité)
 1. Créer l'entité `php bin/console make:entity` 
 1. Mettre à jour l'entité (en ajoutant des propriétés, pas en les supprimant `php bin/console make:entity --regenerate`
-1. Décrire une entité `php bin/console doctrine:mapping:info`
+1. Lister les entités `php bin/console doctrine:mapping:info`
+1. Validation d'une entité `php bin/console doctrine:schema:validate`
 
 # Une fois la table terminée ...
 1. `php bin/console make:migration`

@@ -11,3 +11,4 @@ DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
 
 # Une fois la table terminée ...
 1. `php bin/console make:migration`
+1. Effectuer une migration :  `php bin/console doctrine:migrations:migrate`

@@ -11,6 +11,7 @@ DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
 1. Mettre à jour l'entité (en ajoutant des propriétés, pas en les supprimant `php bin/console make:entity --regenerate`
 1. Lister les entités `php bin/console doctrine:mapping:info`
 1. Validation d'une entité `php bin/console doctrine:schema:validate`
+1. Contrôler les migrations `php bin/console doctrine:migrations:status`
 
 # Une fois la table terminée ...
 1. `php bin/console make:migration`

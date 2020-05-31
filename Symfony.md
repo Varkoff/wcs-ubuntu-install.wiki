@@ -12,6 +12,7 @@ DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
 1. Lister les entités `php bin/console doctrine:mapping:info`
 1. Validation d'une entité `php bin/console doctrine:schema:validate`
 1. Contrôler les migrations `php bin/console doctrine:migrations:status`
+1. Migration unitaire d'une entité `php bin/console doctrine:migrations:execute [nom de fichier de ta migration] --down` et `php bin/console doctrine:migrations:execute [nom de fichier de ta migration] --up` 
 
 # Une fois la table terminée ...
 1. `php bin/console make:migration`

@@ -8,4 +8,6 @@ DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
 
 # Créer une table (Entité)
 1. ENtrer la commande dans le terminal `php bin/console make:entity` 
-` 
+
+# Une fois la table terminée ...
+1. `php bin/console make:migration`

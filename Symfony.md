@@ -1,0 +1,11 @@
+# Créer une base de donnée (Doctrine)
+1. Créer le fichier .env.local et ajouter 
+```
+# .env.local
+DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
+```
+1. Entrer la commande dans le terminal `php bin/console doctrine:database:create`
+
+# Créer une table (Entité)
+1. ENtrer la commande dans le terminal `php bin/console make:entity` 
+` 

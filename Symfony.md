@@ -30,6 +30,9 @@ DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
 1. `php bin/console doctrine:fixtures:load --group=UserFixtures --append (pour ne pas perdre les données de la DB`
 1. `php bin/console d:f:l (pour perdre les données de la DB`
 
+# Si le routing ne fonctionne pas sur un serveur d'hébergement
+1. composer require apache-pack
+
 # Peupler les tables avec du faux texte
 1. `composer req  --dev fzaninotto/faker`
 

@@ -21,6 +21,18 @@ DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
 # Générer un CRUD
 1. `php bin/console make:crud`
 
+# Installer CKEditor
+1. `composer require friendsofsymfony/ckeditor-bundle`
+1. `php bin/console ckeditor:install`
+
+# Installer les fixture
+1. `composer require --dev doctrine/doctrine-fixtures-bundle`
+1. `php bin/console doctrine:fixtures:load --group=UserFixtures --append (pour ne pas perdre les données de la DB`
+1. `php bin/console d:f:l (pour perdre les données de la DB`
+
+# Peupler les tables avec du faux texte
+1. `composer req  --dev fzaninotto/faker`
+
 
 # Commandes utiles
 ```

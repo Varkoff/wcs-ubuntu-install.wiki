@@ -1,3 +1,7 @@
+# Lancer un serveur symfony
+1. `symfony server:start`
+1. `symfony serve`
+
 # Créer une base de donnée (Doctrine)
 1. Créer le fichier .env.local et ajouter 
 ```

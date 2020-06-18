@@ -2,6 +2,9 @@
 1. `symfony server:start`
 1. `symfony serve`
 
+# Activer xdebug
+1. Dans les fichiers de configuration, activer le xdebug-remote-control
+
 # Créer une base de donnée (Doctrine)
 1. Créer le fichier .env.local et ajouter 
 ```

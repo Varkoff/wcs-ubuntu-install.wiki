@@ -7,6 +7,10 @@
 1. Ajouter un listener et un point d'arrêt
 1. Extension chrome 'Xdebug'
 
+# Exemple de .env.local
+# .env.local
+DATABASE_URL="mysql://username:password@127.0.0.1:3306/DBname"
+
 # Créer une base de donnée (Doctrine)
 1. Créer le fichier .env.local et ajouter 
 ```

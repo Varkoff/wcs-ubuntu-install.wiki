@@ -1,3 +1,7 @@
+# Créer un projet Symfony
+1. ```symfony new my_project_name --full```
+1.  ```composer create-project symfony/website-skeleton my_project_name```
+
 # Lancer un serveur symfony
 1. `symfony server:start`
 1. `symfony serve`

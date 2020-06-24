@@ -25,6 +25,10 @@ DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
 ```
 1. Entrer la commande dans le terminal `php bin/console doctrine:database:create`
 
+
+# Bundle des form pour création des users
+1. `composer require symfony/form`
+
 # Créer une table (Entité)
 1. Créer l'entité `php bin/console make:entity` 
 1. Mettre à jour l'entité (en ajoutant des propriétés, pas en les supprimant `php bin/console make:entity --regenerate`

@@ -59,6 +59,17 @@ DATABASE_URL="mysql://your_username:your_pwd@127.0.0.1:3306/wild-series"
 # Peupler les tables avec du faux texte
 1. `composer req  --dev fzaninotto/faker`
 
+# Ajouter un service d'envoi de mail
+1. `composer remove symfony/swiftmailer-bundle`
+1. `composer require symfony/mailer`
+1. Ajouter ces lignes au fichier .env.local
+```
+###> symfony/mailer ###
+MAILER_DSN=smtp://localhost
+###< symfony/mailer ###
+```
+1. 
+
 
 # Commandes utiles
 ```

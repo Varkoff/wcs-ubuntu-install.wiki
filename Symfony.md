@@ -2,6 +2,11 @@
 1. `wget https://get.symfony.com/cli/installer -O - | bash`
 1. `sudo mv /home/USERNAME/.symfony/bin/symfony /usr/local/bin/symfony`
 
+#Webpack Encore
+1. `composer require encore`
+1. `yarn install`
+1. `yarn add sass-loader@^7.0.1 node-sass --dev`
+
 # Créer un projet Symfony
 1. ```symfony new my_project_name --full```
 1.  ```composer create-project symfony/website-skeleton my_project_name```

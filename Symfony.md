@@ -1,5 +1,6 @@
 # Installer symfony globalement
-`wget https://get.symfony.com/cli/installer -O - | bash`
+1. `wget https://get.symfony.com/cli/installer -O - | bash`
+1. `sudo mv /home/USERNAME/.symfony/bin/symfony /usr/local/bin/symfony`
 
 # Créer un projet Symfony
 1. ```symfony new my_project_name --full```

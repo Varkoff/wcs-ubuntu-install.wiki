@@ -1,6 +1,6 @@
 # Lancer Apache2 et retirer la page par défaut
 1. Créer un nouveau fichier config pour apache en copiant celui par défaut : 
-* `sudo cp /etc/apache2/sites-available/000-default.config /etc/apache2/sites-available/DOMAIN.config`
+* `sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/DOMAIN.conf`
 * Modifiez le fichier `/etc/apache2/apache2.conf` en ajoutant ces lignes 
 ```
 <VirtualHost *:80>
@@ -9,7 +9,7 @@ ServerName 35.181.29.208
 </VirtualHost>
 ```
 juste en dessous des options de Directory.
-* Modifiez le fichier /etc/apache2/sites-available/DOMAIN.config
+* Modifiez le fichier /etc/apache2/sites-available/DOMAIN.conf
 ```
 <VirtualHost *:80>
 	# The ServerName directive sets the request scheme, hostname and port that

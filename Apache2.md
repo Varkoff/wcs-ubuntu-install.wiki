@@ -4,8 +4,8 @@
 * Modifiez le fichier `/etc/apache2/apache2.conf` en ajoutant ces lignes 
 ```
 <VirtualHost *:80>
-DocumentRoot /var/www/test
-ServerName 35.181.29.208
+DocumentRoot /path/to/dir
+ServerName XX.XX.XX.XX (your IP)
 </VirtualHost>
 ```
 juste en dessous des options de Directory.

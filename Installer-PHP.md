@@ -1,6 +1,6 @@
 Installation des dépendances et des librairies pour utiliser Ubuntu 18.04.
 
-# Installer PHP 7.2
+# Installer PHP
 1. Avant toute installation, effectuer :
 * `sudo apt update && sudo apt upgrade`
 2. Dépendances PHP :

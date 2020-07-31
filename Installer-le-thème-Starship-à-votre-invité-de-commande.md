@@ -1,4 +1,6 @@
-# Installer le thème "starship"
+# Installation du thème "starship"
+![](https://raw.githubusercontent.com/starship/starship/master/media/demo.gif)
+
 1. Téléchargez les polices du terminal avec la commande
 * `sudo apt-get install fonts-powerline`
 1. Téléchargez le thème avec la commande 

@@ -1,4 +1,4 @@
-# Installation du thème "starship"
+# Installation du thème "starship" sur Ubuntu
 ![](https://raw.githubusercontent.com/starship/starship/master/media/demo.gif)
 
 1. Téléchargez les polices du terminal avec la commande
@@ -11,3 +11,8 @@
 `eval "$(starship init bash)"`
 1. Sauvegardez
 1. Relancez le terminal
+
+# Installation sur Windows
+Créer un profile Windows Powershell
+Installer Chocolatey (package manager)
+chocolatey install starship

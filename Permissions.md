@@ -5,4 +5,4 @@
 
 # Changer les permissions d'un utilisateur sur des fichiers
 1. `sudo chown -R USERNAME path/to/dir/`
-1. `sudo chmod -R 777 USERNAME path/to/dir/`
+1. `sudo chmod -R 777 path/to/dir/`

@@ -8,3 +8,6 @@
 1. Donnez lui les permissions à toutes les bases avec `GRANT ALL PRIVILEGES ON *.* TO 'USERNAME'@'localhost'`
 1. Où seulement les permissions à une seule base avec `GRANT ALL PRIVILEGES ON DB_NAME.* TO 'USERNAME'@'localhost'`
 1. Effectuer un `mysql -u USERNAME -p` devrait fonctionner
+
+#Remove Mysql
+https://linuxscriptshub.com/uninstall-completely-remove-mysql-ubuntu-16-04/

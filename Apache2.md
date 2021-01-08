@@ -327,3 +327,8 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 
 # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
 ```
+
+a2enmod proxy
+a2enmod proxy_balancer
+a2enmod proxy_express
+a2enmod proxy_http

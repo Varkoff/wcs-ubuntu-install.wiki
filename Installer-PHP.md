@@ -9,7 +9,7 @@ Installation des dépendances et des librairies pour utiliser Ubuntu 18.04.
 3. (Facultatif) : 
 * `sudo apt install curl wget composer git nodejs npm`
 4. Mettre à jour et supprimer les archives :
-* `sudo apt full-upgrade && sudo apt autoremove`
+* `sudo apt full-upgrade && sudo apt autoremove && sudo apt autoclean`
 
 # Créer un serveur d'hébergement sous Ubuntu
 1. Installation des dépendances Mysql & Apache2

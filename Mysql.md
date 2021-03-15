@@ -11,3 +11,9 @@
 
 #Remove Mysql
 https://linuxscriptshub.com/uninstall-completely-remove-mysql-ubuntu-16-04/
+
+#Queries for Wordpress
+// $secondQuery = "SELECT u.id, 
+    // (SELECT meta_value from mfm_usermeta where user_id = u.id and meta_key = 'first_name') as \"Prénom\",
+    // (SELECT meta_value from mfm_usermeta where user_id = u.id and meta_key = 'last_name') as \"Nom\"
+    // FROM `mfm_users` u";

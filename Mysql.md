@@ -17,3 +17,8 @@ https://linuxscriptshub.com/uninstall-completely-remove-mysql-ubuntu-16-04/
     // (SELECT meta_value from mfm_usermeta where user_id = u.id and meta_key = 'first_name') as \"Prénom\",
     // (SELECT meta_value from mfm_usermeta where user_id = u.id and meta_key = 'last_name') as \"Nom\"
     // FROM `mfm_users` u";
+
+#Remove everything
+sudo apt-get remove --purge *mysql\* -y
+sudo apt-get autoremove -y
+sudo apt-get autoclean -y

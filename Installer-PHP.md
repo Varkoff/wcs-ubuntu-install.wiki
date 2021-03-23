@@ -13,4 +13,4 @@ Installation des dépendances et des librairies pour utiliser Ubuntu 18.04.
 
 # Créer un serveur d'hébergement sous Ubuntu
 1. Installation des dépendances Mysql & Apache2
-* `sudo apt install apache2 php libapache2-mod-php mysql-server php-mysql php-curl php-gd php-intl php-json php-mbstring php-xml php-zip`
+* `sudo apt install apache2 php libapache2-mod-php mysql-server php-mysql php-curl php-gd php-intl php-json php-mbstring php-xml php-zip -y`
